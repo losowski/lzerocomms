@@ -22,14 +22,14 @@ class Base (object):
 
 
 	def __del__(self):
-		self.logger.info("Shutting down..")
+		self.logger.debug("Shutting down..")
 		if (None != self.socket):
-			self.logger.info("Closing socket")
+			self.logger.debug("Closing socket")
 			self.socket.close()
 
 
 	def initialise(self):
-		self.logger.info("Initialising")
+		self.logger.debug("Initialising")
 		# 1) Create socket
 		# 2) Connect the socket
 
